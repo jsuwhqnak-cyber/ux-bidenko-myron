@@ -6,7 +6,7 @@ Implementácia digitálneho prototypu z Figma Design v Reacte. Sprievodca pomáh
 
 ## Video
 
-https://youtu.be/2ewmVnz-6bw
+**Video ukážka (YouTube):** https://youtu.be/2ewmVnz-6bw
 
 ## Spustenie
 
