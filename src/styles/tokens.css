@@ -1,0 +1,54 @@
+/*
+ * Dizajnové tokeny podľa Simple Design System (SDS).
+ * Hodnoty sú prevzaté z premenných SDS, ktoré používa prototyp vo Figme.
+ */
+:root {
+  /* farby – pozadia */
+  --sds-bg-default: #ffffff;
+  --sds-bg-secondary: #f5f5f5;
+  --sds-bg-brand: #2d5ead;          /* Blue/600 stmavená kvôli kontrastu (5,6 : 1) */
+  --sds-bg-brand-hover: #234a8a;
+  --sds-bg-brand-light: #e8f0fc;
+  --sds-bg-positive-tertiary: #ebffee;
+  --sds-bg-danger-tertiary: #fee9e7;
+  --sds-bg-warning-tertiary: #fffbeb;
+  --sds-bg-neutral: #e3e3e3;
+  --sds-bg-neutral-hover: #cdcdcd;
+  --sds-scrim: rgba(0, 0, 0, 0.45);
+
+  /* farby – texty a ikony */
+  --sds-text-default: #1e1e1e;
+  --sds-text-secondary: #5c5c5c;
+  --sds-text-on-brand: #f5f5f5;
+  --sds-text-danger: #900b09;
+  --sds-text-positive: #02542d;
+  --sds-icon-positive: #14ae5c;
+  --sds-icon-danger: #c00f0c;
+  --sds-icon-brand: #2d5ead;
+
+  /* okraje */
+  --sds-border-default: #d9d9d9;
+  --sds-border-danger: #c00f0c;
+  --sds-focus: #f5a524;
+
+  /* medzery */
+  --sds-space-100: 4px;
+  --sds-space-200: 8px;
+  --sds-space-300: 12px;
+  --sds-space-400: 16px;
+  --sds-space-600: 24px;
+  --sds-space-800: 32px;
+
+  /* zaoblenia */
+  --sds-radius-200: 8px;
+  --sds-radius-400: 16px;
+  --sds-radius-full: 9999px;
+
+  /* typografia */
+  --sds-font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --sds-text-small: 14px;
+  --sds-text-body: 16px;
+  --sds-text-subheading: 20px;
+  --sds-text-heading: 24px;
+  --sds-text-subtitle: 32px;
+}
