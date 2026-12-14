@@ -77,9 +77,11 @@ src/
 
 ## Deklarácia použitia generatívnej AI
 
-- **Použitie AI:** Áno.
+- **Použitie AI:** Áno, ako pomocník pri implementácii.
 - **Nástroje:** Claude (Anthropic).
-- **Účely:** AI podľa môjho prototypu vo Figma Design (obrazovky, texty, scenáre HS-PP01 a PS-PP04) napísala React kód aplikácie, nahrala ukážkové video a pripravila koncept tohto README. Kód som prešiel, spustil a urobil v ňom vlastné úpravy, ktoré sú v histórii commitov.
+- **Podklady:** Implementácia vychádza z môjho digitálneho prototypu vo Figma Design a zo scenárov HS-PP01 a PS-PP04 z predchádzajúcich odovzdávok.
+- **Na čo som AI použil:** Podľa môjho prototypu AI vygenerovala React kód aplikácie, pripravila ukážkové video a navrhla štruktúru tohto README.
+- **Moja práca s výsledkom:** Kód som prešiel a spustil. Vlastné úpravy sú v histórii commitov.
 - **Kritické posúdenie:** Pri prevode z Figmy som skontroloval, že sú zachované oba scenáre a všetky stavy (chyba vo formulári, chýbajúci súhlas, návrat k uloženému postupu). Modrú farbu som oproti Figme stmavil, aby mal biely text dostatočný kontrast. Funkcie, ktoré by vyžadovali server (skutočné podanie na úrad), som zámerne nerobil – sú mimo rozsahu.
 
 ## Nepovinné podklady
