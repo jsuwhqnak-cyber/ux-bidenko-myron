@@ -92,4 +92,12 @@ src/
 
 ## Moje zmeny
 
-Zoznam zmien, ktoré som urobil sám po vygenerovaní kódu, je v histórii commitov.
+**V tejto odovzdávke (3. časť):**
+- Spustil som aplikáciu (`npm install`, `npm run dev`) a prešiel som oba scenáre HS-PP01 a PS-PP04.
+- Skontroloval som ukážkové video, nahral som ho na YouTube a doplnil odkaz do README.
+- Prečítal som deklaráciu použitia AI a dal som ju prepísať tak, aby presne zodpovedala tomu, čo robila AI a čo ja.
+
+**Z predchádzajúcich odovzdávok, na ktorých aplikácia stavia:**
+- Vybral som tému a problém (zmena trvalého pobytu pre ľudí, ktorí ťažko čítajú).
+- Pri digitálnom prototype som určoval vizuálny smer (tmavší modrý pás v hlavičke, farby, pozadie, animácie, viac obsahu na obrazovkách) a požadoval opravy (rozpadávanie na rôznych veľkostiach telefónov, nízky kontrast).
+- Prototyp vo Figme som sám prešiel a kontroloval.
